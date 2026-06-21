@@ -1,0 +1,32 @@
+{
+  "name": "pomo",
+  "version": "0.1.0",
+  "description": "Pomodoro Activity Logger - a CLI for running Pomodoro sessions with automatic activity logging",
+  "type": "module",
+  "bin": {
+    "pomo": "dist/pomo.js"
+  },
+  "main": "dist/pomo.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "12.1.0",
+    "node-notifier": "10.0.1",
+    "uuid": "9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.0",
+    "@types/node-notifier": "8.0.5",
+    "@types/uuid": "9.0.8",
+    "fast-check": "3.19.0",
+    "typescript": "5.5.4",
+    "vite": "5.0.12",
+    "vitest": "1.6.0"
+  }
+}
