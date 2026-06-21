@@ -7,6 +7,8 @@
     "pomo": "dist/pomo.js"
   },
   "main": "dist/pomo.js",
+  "license": "MIT",
+  "author": "Siddharth Singh",
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "vitest --run",

@@ -74,3 +74,7 @@ integration tests for guards and side effects.
 - `src/adapters/` — side effects behind interfaces (clock, renderer, notifier, sound, stores, IPC)
 - `src/session/` — the `SessionRunner` cycle loop
 - `src/cli.ts` — the `commander`-based command surface
+
+## License
+
+[MIT](LICENSE) © Siddharth Singh
